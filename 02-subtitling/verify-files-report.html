@@ -1,0 +1,131 @@
+﻿<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:XmlReporting="urn:XmlReporting">
+  <head>
+    <META http-equiv="Content-Type" content="text/html; charset=utf-8"><LINK href="file:///C:\Program Files\Trados\Trados Studio\Studio19\ReportResources\css\reports.css" type="text/css" rel="stylesheet"><script>
+					
+					function OpenFileAndRunVerification(guid)
+					{
+						if (window.external)
+						{
+							try
+							{
+							    window.chrome.webview.postMessage(guid);
+							}
+							catch (e)
+							{
+								document.getElementById(guid).click();
+							}
+						}
+						else
+						{
+							document.getElementById(guid).click();
+						}
+					}
+					
+					function OpenFileAndGoToSegment(guid, paragraph, segment)
+					{
+						if (window.external)
+						{
+							try
+							{
+							    window.chrome.webview.postMessage(guid + "/" + paragraph + "/" + segment);
+							}
+							catch (e)
+							{
+								document.getElementById(guid).click();
+							}
+						}
+						else
+						{
+							document.getElementById(guid).click();
+						}
+					}
+
+           </script></head>
+  <body>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0">
+      <tr>
+        <td width="100%">
+          <h1>Verify Files Report</h1>
+        </td>
+        <td valign="top"><img src="file:///C:\Program Files\Trados\Trados Studio\Studio19\ReportResources\images/TradosStudio_Logo.svg&#xD;&#xA;				"></td>
+      </tr>
+    </table>
+    <h2 class="first">Summary</h2>
+    <table class="InfoTable" border="0" cellspacing="0" cellpadding="2" width="100%">
+      <tr>
+        <td class="InfoItem">Project:</td>
+        <td class="InfoData">Nebula Stream – M2 Subtitling – Tears of Steel</td>
+      </tr>
+      <tr>
+        <td class="InfoItem">Customer:</td>
+        <td class="InfoData">fictional client for practice: Nebula Stream
+                   ()
+                </td>
+      </tr>
+      <tr>
+        <td class="InfoItem">Files:</td>
+        <td class="InfoData">1</td>
+      </tr>
+      <tr>
+        <td class="InfoItem">Created At:</td>
+        <td class="InfoData">21/12/2026 8:26:35 μμ</td>
+      </tr>
+    </table>
+    <h2>Statistics</h2>
+    <table border="0" cellspacing="10" cellpadding="0">
+      <tr>
+        <td valign="top">
+          <table class="VerificationStatisticsTable" border="0" cellspacing="0" cellpadding="2" width="200px">
+            <tr style="">
+              <td>Errors:</td>
+              <td>0</td>
+            </tr>
+            <tr style="">
+              <td>Warnings:</td>
+              <td>0</td>
+            </tr>
+            <tr style="">
+              <td>Information:</td>
+              <td>0</td>
+            </tr>
+            <tr style="font-weight:bold;background-color:#aed0f0;">
+              <td>Total:</td>
+              <td>0</td>
+            </tr>
+            <tr>
+              <td><br></td>
+              <td><br></td>
+            </tr>
+            <tr style="">
+              <td>Ignored:</td>
+              <td>0</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <h2>File Details</h2>
+    <table border="0" cellspacing="10" cellpadding="0" width="100%">
+      <tr>
+        <td colspan="2">
+          <table class="VerificationReportTable" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+              <th colspan="&#xD;&#xA;              8&#xD;&#xA;            " style=""><img src="file:///C:\Program Files\Trados\Trados Studio\Studio19\ReportResources\images/flags/1032.bmp">
+           
+          <a href="&#xD;&#xA;              javascript:OpenFileAndRunVerification('c0443b6f-c77a-4e97-9ab4-be8a34249b4f')&#xD;&#xA;            ">TOS-en.srt.sdlxliff</a><a id="c0443b6f-c77a-4e97-9ab4-be8a34249b4f" style="display:none" href="C:\Users\Melina\Desktop\project nebula\02-subtitling\trados-project\el-GR\TOS-en.srt.sdlxliff">TOS-en.srt.sdlxliff</a></th>
+            </tr>
+            <tr>
+              <td valign="top"> </td>
+              <td valign="top"></td>
+              <td valign="top" colspan="3" width="100%">No Errors Reported.</td>
+              <td valign="top"> </td>
+            </tr>
+          </table>
+       
+
+
+  </td>
+      </tr>
+    </table>
+  </body>
+</html>
