@@ -11,7 +11,8 @@ Glossary for **Nebula Stream**, a fictional sci-fi streaming platform launching 
 | `Nebula_Stream_Glossary_EN-EL.xlsx` | The glossary: 39 entries with definitions, context sentences, research notes and status. Its Read me sheet explains the columns. |
 | `style-guide.md` | How Greek text is written for the client: register, punctuation, numbers and dates, UI conventions. |
 | `review-log.md` | The review of the glossary before approval: criteria, queries, answers and final verdict. |
-| `termbase/Nebula_Stream_EN-EL.sdltb` | The MultiTerm termbase, for use in Trados Studio. |
+| `termbase/Nebula_Stream_EN-EL.ttb` | The termbase for Trados Studio 2026, which uses the TTB format and no longer opens .sdltb files. Migrated from the .sdltb with Trados's own migration tool; same content. |
+| `termbase/Nebula_Stream_EN-EL.sdltb` | The same termbase in MultiTerm format, for MultiTerm and earlier Trados versions. |
 | `termbase/export/` | The termbase in an open format: the entries (`…_export.xml`), the structure and picklists (`…_definition.xdt`) and the export log. |
 
 ---
