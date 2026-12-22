@@ -104,7 +104,7 @@ Style: capitals, no accents, no italics; bottom of the screen, or top when a dia
 |---|---|---|---|---|
 | 1 | 00:00:01,663 → 00:00:03,984 | Blender Foundation Presents | Η BLENDER FOUNDATION ΠΑΡΟΥΣΙΑΖΕΙ | Opening credit, not plot-relevant; included for completeness, as the first text the viewer sees. Organisation name kept in Latin letters (Netflix Greek guide: international entities are not transliterated). |
 | 2 | 00:00:05,152 → 00:00:07,963 | the Mango Open Movie project | ΤΟ ΠΡΟΤΖΕΚΤ MANGO OPEN MOVIE | Credit; included for completeness. Project name kept in Latin letters. |
-| 3 | 00:00:19,210 → 00:00:22,083 | This film is supported by / the Netherlands Film Fund | ΜΕ ΤΗΝ ΥΠΟΣΤΗΡΙΞΗ ΤΟΥ<br>NETHERLANDS FILM FUND | Credit; included for completeness. *The* dropped: the fund's name is *Netherlands Film Fund*; the Greek article ΤΟΥ does the same job. |
+| 3 | 00:00:19,210 → 00:00:22,083 | This film is supported by / the Netherlands Film Fund | ΜΕ ΤΗΝ ΥΠΟΣΤΗΡΙΞΗ<br>ΤΟΥ NETHERLANDS FILM FUND | Credit; included for completeness. *The* dropped: the fund's name is *Netherlands Film Fund*; the Greek article ΤΟΥ does the same job. |
 | 13 | 00:00:42,625 → 00:00:44,668 | 40 YEARS LATER | 40 ΧΡΟΝΙΑ ΜΕΤΑ | Plot-relevant: shows the time jump. Top of the screen (`{\an8}`): overlaps dialogue subtitle 12. |
 | 15 | 00:00:54,970 → 00:00:56,970 | SIMULATION READY... | ΠΡΟΣΟΜΟΙΩΣΗ ΕΤΟΙΜΗ | Plot-relevant: on-screen system message. |
 | 17 | 00:01:06,083 → 00:01:08,083 | TEARS OF STEEL | ΔΑΚΡΥΑ ΑΠΟ ΑΤΣΑΛΙ | Main title. No official Greek title was found, so the title is translated. |

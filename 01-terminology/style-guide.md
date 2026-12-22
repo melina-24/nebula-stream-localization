@@ -65,14 +65,14 @@ Limits and conventions follow the [Netflix Greek Timed Text Style Guide](https:/
 | Characters per line | max 42 |
 | Lines per subtitle | max 2; one line when the text fits |
 | Reading speed | max 17 characters per second (spaces and punctuation included) |
-| Line breaks | by syntactic unit; bottom subtitles shaped as a pyramid (line 2 longer) |
+| Line breaks | by syntactic unit; bottom subtitles shaped as a pyramid (line 2 longer) where the syntax allows |
 
 - **Two speakers in one subtitle:** a hyphen with no space before each line, one speaker per line:
   ```
   -Θα μας λείψετε.
   -Γεια.
   ```
-- **Ellipsis:** the single character … ; used for a pause of 2 seconds or more or an interruption, not when a sentence simply continues into the next subtitle.
+- **Ellipsis:** the single character … ; used for a pause of 2 seconds or more, a hesitation, or an interruption, not when a sentence simply continues into the next subtitle without a pause.
 - **Quotation marks (exception to section 4):** double quotes " " with no inner spaces; single quotes ' ' inside them.
 - **Numbers (exception to section 5):** one to ten spelled out, 11 and above as numerals; times in dialogue spelled out (*στις τρεις*).
 - **Register:** characters use εσύ or εσείς as the scene requires (section 2).
